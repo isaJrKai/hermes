@@ -1,0 +1,63 @@
+front,back,tag
+What is a syllogism?,A deductive argument in which premises support a conclusion through a logical form.,logic
+Validity vs soundness?,Validity: conclusion follows if premises are true. Soundness: valid argument with true premises.,logic
+What is a formal fallacy?,"A mistake in the logical structure of an argument, independent of its subject matter.",logic
+What is an informal fallacy?,"A reasoning defect tied to relevance, ambiguity, unsupported assumptions, context or evidence.",logic
+Equivocation?,A key word changes meaning within an argument and the shift helps produce the conclusion.,language
+Amphiboly?,A fallacy or ambiguity caused by sentence grammar or structure rather than a single word.,language
+Sorites paradox?,A puzzle where repeated tiny changes and a vague predicate appear to force an implausible conclusion.,language
+What is empirical evidence?,"Observation or measurement that bears on a claim, interpreted through instruments, procedures and assumptions.",evidence
+Why is correlation not causation?,"Association may arise from confounding, reverse causation, selection effects or coincidence.",evidence
+What is Bayesian updating?,Updating prior odds using the likelihood ratio supplied by new evidence.,probability
+Ontological reductionism?,The philosophical view that higher-level things or facts are ultimately grounded in more fundamental reality.,philosophy of science
+Methodological reductionism?,Studying a complex phenomenon by analysing its components or lower-level mechanisms.,philosophy of science
+What is emergence?,Higher-level patterns or properties arising from organised interactions among components.,systems
+What is the egocentric predicament?,The epistemic challenge of knowing a shared world and other minds through first-person experience.,epistemology
+What is the Omphalos hypothesis?,Gosse's proposal that creation could contain signs of a past that never occurred; a historical theological thought experiment.,epistemology
+"Gödel first incompleteness theorem, broadly?","Any consistent, effectively axiomatized formal theory with enough arithmetic is incomplete: some sentences are neither provable nor refutable within it.",logic/mathematics
+"Gödel second incompleteness theorem, broadly?","Under the relevant formal assumptions, such a theory cannot prove its own consistency if it is consistent.",logic/mathematics
+What does Gödel not prove about consciousness?,It does not prove that consciousness is nonphysical or beyond science; that requires separate philosophical arguments.,logic/mathematics
+What is Gödel numbering?,"A method of encoding symbols, formulas and proofs as natural numbers so arithmetic can represent statements about syntax.",logic/mathematics
+State the Collatz rule.,"For positive n: if even, replace with n/2; if odd, replace with 3n+1; repeat.",number theory
+Is Collatz solved?,No general proof is known; it remains an open problem.,number theory
+Why isn't Collatz automatically chaos?,"Determinism and irregular appearance do not establish the technical conditions of chaos, such as sensitive dependence.",dynamical systems
+What is Belphegor's prime?,A particular palindromic prime with a central 666 surrounded by matching runs of zeros and 1s at the ends.,number theory
+What is the brachistochrone?,The minimum-time frictionless descent curve under uniform gravity between two specified points; a cycloid segment.,calculus
+Why is the brachistochrone not the shortest path?,"The objective is time, not distance; early acceleration can make a longer path faster.",calculus
+What is the Lorentz factor?,"gamma = 1/sqrt(1-v^2/c^2), relating inertial-frame measurements in special relativity.",physics
+What is beta in relativity?,"beta = v/c, the object's speed as a fraction of the speed of light.",physics
+What is proper time?,The time interval measured by a clock following the worldline between the relevant events.,physics
+Doomsday argument?,A controversial probabilistic argument that uses an observer's birth rank and sampling assumptions to reason about total human population.,cosmology/probability
+Chronocentrism?,A present-centred bias that treats one's own era as uniquely important or advanced.,history
+What is the holographic principle?,A theoretical idea linking information/entropy in a gravitational region to degrees of freedom on a lower-dimensional boundary in specified frameworks.,theoretical physics
+Does holography prove the universe is an illusion?,"No. It concerns mathematical/theoretical descriptions in particular gravitational settings, not unreality of everyday objects.",theoretical physics
+What is a fractal?,A mathematical object or pattern with scaling structure; natural examples usually apply over limited ranges.,mathematics
+What is the hard problem of consciousness?,Why physical processes are accompanied by subjective experience—why there is something it is like to be a conscious subject.,mind
+What are qualia?,"The subjective or phenomenal qualities of experience, such as the feel of pain or the appearance of red.",mind
+Does a chatbot saying it feels pain prove qualia?,No. The report is behavioural output; subjective experience requires a separate theory and evidence.,mind/AI
+What is terminal/paradoxical lucidity?,Reported unexpected clarity or communication in severe dementia; prevalence and mechanisms remain uncertain.,mind/clinical reports
+What is construal level theory?,A theory linking psychological distance to more abstract or concrete mental representations.,psychology
+Name four psychological distances in construal level theory.,"Temporal, spatial, social and hypothetical distance.",psychology
+Stoicism's central ethical emphasis?,Virtue and sound judgement are central to flourishing; externals do not determine moral worth.,philosophy
+Epicureanism's central ethical emphasis?,"Stable pleasure, freedom from pain and mental disturbance, prudence and friendship—not luxury excess.",philosophy
+What is Neoplasticism?,"A De Stijl-associated art programme, especially Mondrian's vertical/horizontal compositions and restricted primary-colour palette.",art history
+Geometric abstraction?,"A broad family of non-representational art using geometric forms, line, colour and composition.",art history
+Tensegrity?,A structural system where separated compression members are stabilised by a continuous tension network.,engineering/art
+Fractal vs tensegrity?,Fractals concern scaling patterns; tensegrity concerns mechanical force balance in a specific structure.,cross-domain
+Cybernetics?,"Study of control and communication in animals, machines and organisations.",systems
+Negative feedback?,A loop that counteracts deviations from a target or reference state.,systems
+Positive feedback?,"A loop that amplifies change, potentially stabilising or destabilising depending on context.",systems
+Why do diagrams omit information?,They are task-specific representations that preserve selected relationships and suppress others for clarity.,representation
+What is the map-territory distinction?,A representation is not the thing represented; a model is useful only relative to a purpose and limits.,epistemology
+What is computability?,The study of which problems can be solved by algorithms in principle.,computer science
+Computability vs complexity?,Computability asks whether an algorithm exists; complexity asks how resources grow as inputs grow.,computer science
+What does information theory quantify?,Uncertainty in probability distributions and limits of communication; not automatically semantic meaning or truth.,information theory
+What is a selection effect?,A bias introduced because observations are conditioned on who or what entered the observed sample.,statistics
+What is a confounder?,A variable associated with both an exposure and outcome that can distort an observed relationship.,causal inference
+What is scientific realism?,"Broadly, the view that successful scientific theories aim to describe a mind-independent world, including unobservable entities.",philosophy of science
+What is instrumentalism?,"A view that theories are tools for organising observations and making predictions, without requiring literal truth of every theoretical entity.",philosophy of science
+What does C-L-E-A-R stand for?,"Claim, Level, Evidence, Alternatives, Reach: a checklist for evaluating a cross-domain or high-impact claim.",meta-knowing
+What is intellectual humility?,"Matching confidence to evidence, recognising limits, and remaining willing to revise beliefs.",meta-knowing
+What is the key lesson of Royle's Flying Mathematicians?,"Mathematical models meet instruments, pilots, engineering, institutions, experimentation and human risk.",reading
+What is the first rule for unverified books?,"Verify the title page, copyright page, author, publisher, year, edition and ISBN before assigning content or claims.",reading
+Why doesn't a long finite search prove a universal conjecture?,It checks only finitely many inputs; a universal claim needs a proof covering all allowed inputs.,proof
